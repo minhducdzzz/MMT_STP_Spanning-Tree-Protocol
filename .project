@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- =============================================================
+     .cproject  –  Cấu hình build OMNeT++ IDE cho project STP
+     ============================================================= -->
+<projectDescription>
+    <name>stp-simulation</name>
+    <comment>Mô phỏng STP – INET 4.5 / OMNeT++ 6.x</comment>
+    <projects>
+        <project>INET</project>
+    </projects>
+    <buildSpec>
+        <buildCommand>
+            <name>org.omnetpp.ide.OmnetppNature</name>
+            <arguments/>
+        </buildCommand>
+    </buildSpec>
+    <natures>
+        <nature>org.omnetpp.ide.OmnetppNature</nature>
+        <nature>org.eclipse.cdt.core.cnature</nature>
+        <nature>org.eclipse.cdt.core.ccnature</nature>
+    </natures>
+</projectDescription>
